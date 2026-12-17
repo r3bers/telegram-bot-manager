@@ -19,7 +19,7 @@
     ],
     "require": {
         "php": "~8.4.27 || ^8.5.12",
-        "longman/telegram-bot": "^0.85",
+        "longman/telegram-bot": "^0.86.0",
         "longman/ip-tools": "^1.2",
         "psr/log": "^1.0|^2.0|^3.0"
     },
